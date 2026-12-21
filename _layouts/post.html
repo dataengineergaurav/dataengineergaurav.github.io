@@ -3,10 +3,10 @@ layout: default
 ---
 <article class="article">
   <header class="article-header">
-    <p class="eyebrow">Insight · {{ page.date | date: "%-d %B %Y" }}</p>
+    <p class="label">Insight · {{ page.date | date: "%-d %B %Y" }}</p>
     <h1>{{ page.title | escape }}</h1>
     {% if page.summary %}<p class="lede">{{ page.summary | escape }}</p>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>
-  <aside class="cta-panel"><h2>Need this kind of clarity in your data or AI platform?</h2><a class="button button-primary" href="https://calendly.com/gauravgurjar/15min">Discuss your data challenge</a></aside>
+  <aside class="cta-panel"><h2>Need this kind of clarity in your data or AI platform?</h2><a class="btn btn--primary" href="https://calendly.com/gauravgurjar/15min">Discuss your data challenge →</a></aside>
 </article>

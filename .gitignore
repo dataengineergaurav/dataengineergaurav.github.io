@@ -15,3 +15,5 @@ vendor/
 __pycache__/
 index.md.bak
 assets/diagrams/
+
+.oil-ui/
