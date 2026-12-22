@@ -9,7 +9,6 @@ layout: none
 <meta name="theme-color" content="#f5f0e5">
 {% seo title=false %}
 <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2318372a'/><text x='50%25' y='56%25' text-anchor='middle' font-family='Georgia,serif' font-size='16' font-weight='700' fill='%23f5f0e5'>G</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
@@ -17,6 +16,7 @@ layout: none
 <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: cache_bust | relative_url }}">
 {% include head-custom.html %}
 </head>
+<body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
@@ -46,7 +46,7 @@ layout: none
 
   <section class="hero">
     <div class="wrap">
-      <p class="label reveal">Senior data engineer &amp; AI data platform architect · Dubai</p>
+      <p class="label reveal">Enterprise AI Solutions Architect · Senior data engineer · Dubai</p>
       <h1 class="reveal">Reliable data and <em>governed</em> AI systems.</h1>
       <p class="hero__lede reveal">From architecture through production. I help teams modernize data platforms, automate high-value workflows, and build policy-aware AI systems that remain reliable in production.</p>
       <div class="hero__actions reveal">
@@ -145,6 +145,7 @@ layout: none
       <div class="band__head">
         <span class="label">02 / Selected work — ledger</span>
         <h2>Systems that held up.</h2>
+        <a class="row__link" href="{{ '/work/' | relative_url }}" style="margin:0">View all case studies →</a>
       </div>
       <div>
         {% assign featured_projects = site.projects | where: "featured", true | sort: "order" %}
@@ -163,13 +164,13 @@ layout: none
         {% endfor %}
         <article class="row reveal">
           <div>
-            <h3><a href="{{ '/work/' | relative_url }}">Multi-location veterinary inventory ETL</a></h3>
+            <h3><a href="{{ '/work/veterinary-inventory-etl/' | relative_url }}">Multi-location veterinary inventory ETL</a></h3>
             <p>A modular inventory-adjustment package with typed validation at the API boundary and a weekly schedule, proving location coverage before anything is published.</p>
             <p class="row__outcome">Coverage checked at publish time, exceptions handled rather than dropped, releases reproducible run to run.</p>
           </div>
           <div>
             <p class="row__meta">Veterinary healthcare · 46 clinic locations</p>
-            <a class="row__link" href="{{ '/work/' | relative_url }}">View all case studies →</a>
+            <a class="row__link" href="{{ '/work/veterinary-inventory-etl/' | relative_url }}">View case study →</a>
           </div>
         </article>
       </div>
@@ -256,7 +257,7 @@ layout: none
         <h2 class="reveal" style="font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.06;letter-spacing:-0.03em;margin:0.4rem 0 1.4rem">Technical depth, delivery focus.</h2>
         <div class="reveal">
           <p>7+ years, in three acts. Regulated eDiscovery ingestion at a FedRAMP-authorized legal platform, where every dataset had to be defensible downstream. Public-health data science used by 2M+ people. Then five years of governed cloud data platforms in insurance and regulated markets: 300+ production pipelines, dimensional models and compliance datasets.</p>
-          <p>Most recently, on-device AI — policy-aware routing, grounded retrieval and provenance controls for a browser agent that keeps data on the device.</p>
+          <p>Most recently, on-device AI — policy-aware routing, grounded retrieval and provenance controls for a browser agent that keeps data on the device. Since December 2026, working as an Enterprise AI Solutions Architect in Dubai.</p>
         </div>
         <p class="spec reveal"><b>Core technology:</b> Python · SQL · TypeScript · AWS · Redshift · dbt · Airflow · PySpark · FastAPI · Pydantic</p>
         <p class="spec reveal" style="border-top:0;padding-top:0;margin-top:0.6rem"><b>Certified:</b> IBM Data Engineer · IBM Data Warehouse Engineer · dbt Fundamentals · Dagster &amp; dbt · Coursera Data Engineering Professional · UAE AI Camp · <a href="/credentials/" style="color:var(--gold-ink)">Full credentials →</a></p>
@@ -270,7 +271,7 @@ layout: none
           <a href="https://x.com/dubaidataguy"><span>X</span><span>@dubaidataguy</span></a>
           <a href="https://gauravgurjar.medium.com/"><span>Medium</span><span>gauravgurjar</span></a>
         </div>
-        <p style="margin-top:1.1rem;font-size:0.875rem;color:var(--ink-3)">Open to select strategic leadership roles.</p>
+        <p style="margin-top:1.1rem;font-size:0.875rem;color:var(--ink-3)">Available for select advisory and architecture engagements.</p>
       </div>
     </div>
   </section>
@@ -307,6 +308,7 @@ layout: none
       <a href="https://www.linkedin.com/in/ggurjarsocl/">LinkedIn</a>
       <a href="https://gauravgurjar.medium.com/">Medium</a>
       <a href="https://x.com/dubaidataguy">X</a>
+      <a href="https://ggurjar.gumroad.com/l/agentic-ai-readiness-scorecard" target="_blank" rel="noopener">Scorecard</a>
     </nav>
   </div>
 </footer>
@@ -341,5 +343,5 @@ layout: none
   });
 })();
 </script>
-
+</body>
 </html>

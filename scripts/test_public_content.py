@@ -24,7 +24,7 @@ SOURCE_EXCLUDED_DIRS = {
 }
 
 HOMEPAGE_PROOF = (
-    "300+", "2M+", "7+ years", "Open to select strategic leadership roles",
+    "300+", "2M+", "7+ years", "Enterprise AI Solutions Architect",
 )
 
 GOOGLE_SERVICE_HOSTS = {"www.googletagmanager.com", "maps.googleapis.com", "fonts.googleapis.com"}
@@ -299,7 +299,7 @@ class PublicContentTests(unittest.TestCase):
                 root.mkdir()
                 page = root / suffix
                 prefix = "" if mode == "source" else (
-                    "300+ 2M+ 7+ years Open to select strategic leadership roles "
+                    "300+ 2M+ 7+ years Enterprise AI Solutions Architect "
                 )
                 for case, content, rejected in cases:
                     with self.subTest(mode=mode, case=case):
@@ -344,7 +344,7 @@ class PublicContentTests(unittest.TestCase):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
             (root / "index.html").write_text(
-                "300+ 2M+ 7+ years Open to select strategic leadership roles",
+                "300+ 2M+ 7+ years Enterprise AI Solutions Architect",
                 encoding="utf-8",
             )
             (root / "blog").mkdir()
@@ -359,7 +359,7 @@ class PublicContentTests(unittest.TestCase):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
             homepage = root / "index.html"
-            proof = "300+ 2M+ 7+ years Open to select strategic leadership roles "
+            proof = "300+ 2M+ 7+ years Enterprise AI Solutions Architect "
             for case, content, finding in (
                 ("HTML entity", "ISH&#73;R", "ishir"),
                 ("element boundary", "Case<strong>point</strong>", "casepoint"),
@@ -379,7 +379,7 @@ class PublicContentTests(unittest.TestCase):
                     "generated",
                     "index.html",
                     find_public_content_findings,
-                    "300+ 2M+ 7+ years Open to select strategic leadership roles ",
+                    "300+ 2M+ 7+ years Enterprise AI Solutions Architect ",
                 ),
             ):
                 with self.subTest(mode=mode):
@@ -397,14 +397,14 @@ class PublicContentTests(unittest.TestCase):
 
             self.assertEqual(
                 find_public_content_findings(root),
-                [f"{homepage}: missing Open to select strategic leadership roles"],
+                [f"{homepage}: missing Enterprise AI Solutions Architect"],
             )
 
     def test_generated_site_rejects_google_engagement(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
             (root / "index.html").write_text(
-                "300+ 2M+ 7+ years Open to select strategic leadership roles Google engagement",
+                "300+ 2M+ 7+ years Enterprise AI Solutions Architect Google engagement",
                 encoding="utf-8",
             )
 

@@ -60,12 +60,16 @@ permalink: /credentials/
     <h2 id="practice-heading">Practice</h2>
     <div class="work-ledger">
       <div class="work-row">
+        <p class="eyebrow">Current role</p>
+        <p>Enterprise AI Solutions Architect, Dubai, UAE (since December 2026).</p>
+      </div>
+      <div class="work-row">
         <p class="eyebrow">Location</p>
-        <p>Dubai, UAE. UAE Golden Visa holder. Available for remote engagements worldwide.</p>
+        <p>Dubai, UAE. UAE Golden Visa holder. Available for remote advisory engagements worldwide.</p>
       </div>
       <div class="work-row">
         <p class="eyebrow">Engagement</p>
-        <p>Consulting, advisory, and architecture work, delivered client-side or as a technical advisor. Also open to select strategic leadership roles.</p>
+        <p>Select advisory and architecture engagements alongside full-time Enterprise AI Solutions Architect work.</p>
       </div>
     </div>
   </section>

@@ -3,11 +3,9 @@ layout: post
 title: "Before Upgrading the Model, Fix the Text-to-SQL Pipeline"
 date: 2026-08-31
 topic: Analytics Delivery
-summary: "A controlled study of modular in-context-learning text-to-SQL systems suggests that execution-feedback refinement should be tested before model upgrades. The practical lesson is not to copy a benchmark stack wholesale, but to evaluate models and pipeline modules as one governed system under accuracy"
+summary: "A controlled study of modular text-to-SQL systems suggests testing execution-feedback refinement before upgrading the model. The practical lesson is to evaluate models and pipeline modules as one governed system across accuracy, cost, and latency."
 description: "A production-focused interpretation of Jiayan Lin and co-authors\u2019 accuracy\u2013cost analysis of text-to-SQL pipelines, including deployment limits and a concrete framework for choosing between refinement, pipeline enrichment, candidate selection, and a stronger model."
 ---
-
-# Before Upgrading the Model, Fix the Text-to-SQL Pipeline
 
 When a text-to-SQL system produces disappointing answers, upgrading the language model is an obvious response. It is also an incomplete one.
 

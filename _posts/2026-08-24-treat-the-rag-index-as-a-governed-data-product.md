@@ -7,8 +7,6 @@ summary: "A practical framework for deciding when to compile source-supported cl
 description: "Kyle Wild, Yusuke Takahashi, and Asako Uraki propose ingest-time semantic compilation for RAG. Their preprint offers promising evidence, but production adoption depends on workload economics, provenance controls, update behavior, and careful evaluation."
 ---
 
-# Treat the RAG Index as a Governed Data Product
-
 Most retrieval-augmented generation systems index where information appears but leave the expensive semantic work until a question arrives. The reader model must resolve references, identify speakers, separate assertions from quotations, and find the relevant sentence inside retrieved text. The next query may pay for much of that interpretation again.
 
 Kyle Wild, Yusuke Takahashi, and Asako Uraki argue that this resembles repeatedly scanning data that should have been indexed. In their 2026 preprint, *RAG Deserves an Index: Why Ingest-Time Compilation Beats Query-Time Interpretation*, they propose moving recurring interpretation to ingestion. Their approach, called ingest-time semantic compilation, or ISC, stores validated, self-contained claims alongside embeddings and source evidence.

@@ -1,4 +1,4 @@
-# Gaurav Gurjar — Senior Data Engineer & AI Data Platform Architect
+# Gaurav Gurjar — Enterprise AI Solutions Architect & Senior Data Engineer
 
 A Jekyll consulting site for senior data engineering, reliable platforms, governed AI, and production delivery.
 
